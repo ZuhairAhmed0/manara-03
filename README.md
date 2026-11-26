@@ -34,14 +34,13 @@ npm start
    - `ACCESS_TOKEN_SECRET`: سلسلة نصية عشوائية وطويلة لتوقيع الـ Access Token.
    - `REFRESH_TOKEN_SECRET`: سلسلة نصية عشوائية وطويلة لتوقيع الـ Refresh Token.
    - `NODE_ENV`: `production`
-5. بعد نجاح الـ Build وبدء الخدمة، يمكنك تطبيق الـ migrations عبر لوحة تحكم Render Shell أو جهازك:
-   ```bash
-   npm run db:deploy --prefix server
-   ```
-   ولتوليد البيانات التجريبية (Seed):
-   ```bash
-   npm run db:seed --prefix server
-   ```
+5. **تطبيق قاعدة البيانات تلقائياً (بدون الحاجة لـ Render Shell):**
+   - تم ضبط أمر التشغيل `npm start` ليقوم بتطبيق الـ Migrations تلقائياً عند إقلاع السيرفر (`npm run db:deploy`).
+   - لا تحتاج إلى اشتراك مدفوع لـ Shell في Render إطلاقاً.
+   - لتوليد أو إعادة تعيين البيانات التجريبية (Seed)، يمكنك ببساطة تشغيل الأمر مباشرة من جهازك المحلي:
+     ```bash
+     npm run db:seed
+     ```
 
 *ملاحظة:* المشروع يحتوي أيضاً على ملف `render.yaml` يدعم النشر التلقائي عبر **Blueprints**.
 
